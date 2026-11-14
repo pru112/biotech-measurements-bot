@@ -1,6 +1,7 @@
 Biotech Lab Bot is an open-source Telegram assistant built for researchers, students, and laboratory professionals. It bridges the gap between everyday wet-lab calculations and academic literature retrieval, allowing scientists to compute precise measurements and instantly pull related peer-reviewed DOIs directly inside their chat interface.
 
 ✨ Key Features
+
 🧪 Solution & Media Preparation: Instantly scales recipes for standard growth media (LB Broth, LB Agar, PBS, TAE) and calculates mass required for custom molar solutions.
 
 🧬 Molecular Biology Calculators:
