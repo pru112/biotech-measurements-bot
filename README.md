@@ -15,7 +15,9 @@ Serial Dilutions: Maps out multi-step dilution cascades and transfer volumes.
 Centrifuge Conversions: Instantly converts between RPM and $g$-force (RCF) based on rotor radius.
 
 📚 Automated Literature Integration: Queries the official Crossref API dynamically during calculations to append top matching research papers and direct DOI links.
+
 📄 Protocol Exporting: Generates and sends downloadable .txt files of the user's latest calculation history for physical lab notebooks or printing.
+
 🧠 Smart NLP & Command Routing: Powered by a master message router supporting both explicit slash commands (/molarity, /mastermix, /papers, etc.) and natural language parsing (e.g., 50 ml of 0.5M NaCl).
 
 🛠️ Tech Stack
